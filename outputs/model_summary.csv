@@ -1,0 +1,5 @@
+Model,Purpose,Key result
+Linear/Ridge Regression,Predict future spend,"R2=0.30, RMSE=13,838"
+Logistic Regression,Predict purchase likelihood,"Acc=0.72, AUC=0.85"
+KNN Recommender,Recommend similar products,Hit-rate@5=0.47 (baseline 0.09)
+K-Means,Segment customers,"3 segments, silhouette=0.31"
